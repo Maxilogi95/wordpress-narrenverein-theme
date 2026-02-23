@@ -106,9 +106,11 @@ $footer_tag   = (string) get_option( 'narrenverein_footer_tagline', '' );
                         <?php echo esc_html( $copyright ?: $group_name ); ?>
                     </span>
                 </p>
-                <p class="site-footer__copy">
-                    <?php esc_html_e( 'Schwäbisch-alemannische Fasnet', 'narrenverein' ); ?>
-                </p>
+                <?php
+                $footer_credit = (string) get_option( 'narrenverein_footer_credit', __( 'Schwäbisch-alemannische Fasnet', 'narrenverein' ) );
+                if ( $footer_credit ) : ?>
+                    <p class="site-footer__copy"><?php echo esc_html( $footer_credit ); ?></p>
+                <?php endif; ?>
             </div>
 
         </div>

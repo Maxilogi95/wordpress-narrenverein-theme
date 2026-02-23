@@ -47,4 +47,25 @@ function narrenverein_customize_register( WP_Customize_Manager $wp_customize ): 
             ] )
         );
     }
+
+    // ── 2. Footer ──────────────────────────────────────────────────────────
+    $wp_customize->add_section( 'nv_footer', [
+        'title'    => __( 'Footer', 'narrenverein' ),
+        'panel'    => 'nv_panel',
+        'priority' => 20,
+    ] );
+
+    $wp_customize->add_setting( 'narrenverein_footer_credit', [
+        'type'              => 'option',
+        'default'           => __( 'Schwäbisch-alemannische Fasnet', 'narrenverein' ),
+        'sanitize_callback' => 'sanitize_text_field',
+        'transport'         => 'refresh',
+    ] );
+
+    $wp_customize->add_control( 'narrenverein_footer_credit', [
+        'label'       => __( 'Footer-Zusatztext', 'narrenverein' ),
+        'description' => __( 'Kleiner Text in der Fußzeile (z. B. „Schwäbisch-alemannische Fasnet"). Leer lassen zum Ausblenden.', 'narrenverein' ),
+        'section'     => 'nv_footer',
+        'type'        => 'text',
+    ] );
 }
