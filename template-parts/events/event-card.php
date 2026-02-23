@@ -51,7 +51,7 @@ $type_name   = ( $event_types && ! is_wp_error( $event_types ) ) ? $event_types[
                 </span>
             <?php endif; ?>
             <?php if ( $location ) : ?>
-                <span>
+                <span class="nv-event-card__meta-location" title="<?php echo esc_attr( $location ); ?>">
                     <?php if ( $loc_url ) : ?>
                         <a href="<?php echo esc_url( $loc_url ); ?>" target="_blank" rel="noopener noreferrer">
                             <?php echo esc_html( $location ); ?>
