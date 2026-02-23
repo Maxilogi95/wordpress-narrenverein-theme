@@ -81,6 +81,13 @@ function narrenverein_enqueue_assets(): void {
             $ver,
             [ 'strategy' => 'defer', 'in_footer' => true ]
         );
+        wp_enqueue_script(
+            'nv-contact-form',
+            $dir . '/assets/js/contact-form.js',
+            [],
+            $ver,
+            [ 'strategy' => 'defer', 'in_footer' => true ]
+        );
     }
 }
 
