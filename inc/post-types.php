@@ -322,7 +322,7 @@ function narrenverein_events_query( WP_Query $query ): void {
     $query->set( 'posts_per_page', 20 );
 
     // Year filter
-    $year = absint( $_GET['year'] ?? 0 );
+    $year = absint( $_GET['nv_year'] ?? 0 );
 
     // Event type filter
     $event_type_slug = sanitize_key( $_GET['event-type'] ?? '' );

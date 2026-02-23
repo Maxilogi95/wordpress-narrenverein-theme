@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 $current_year      = (int) gmdate( 'Y' );
-$selected_year     = absint( $_GET['year'] ?? 0 );
+$selected_year     = absint( $_GET['nv_year'] ?? 0 );
 $selected_type     = sanitize_key( $_GET['event-type'] ?? '' );
 $archive_url       = get_post_type_archive_link( 'events' ) ?: home_url( '/termine/' );
 
@@ -29,7 +29,7 @@ $event_types = get_terms( [
         <label class="nv-event-filter__label" for="nv-filter-year">
             <?php esc_html_e( 'Jahr', 'narrenverein' ); ?>
         </label>
-        <select id="nv-filter-year" name="year" class="nv-event-filter__select">
+        <select id="nv-filter-year" name="nv_year" class="nv-event-filter__select">
             <option value=""><?php esc_html_e( 'Alle Jahre', 'narrenverein' ); ?></option>
             <?php foreach ( $years as $year ) : ?>
                 <option value="<?php echo esc_attr( $year ); ?>" <?php selected( $selected_year, $year ); ?>>
