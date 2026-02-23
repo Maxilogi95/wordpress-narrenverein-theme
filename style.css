@@ -1,0 +1,17 @@
+/*
+Theme Name:  Narrenverein
+Theme URI:   https://github.com/kohler-dev/narrenverein
+Description: DSGVO-compliant WordPress theme for schwäbisch-alemannische Fasnet Narrengruppen. Zero external dependencies, self-hosted fonts, dark dramatic aesthetic, OpenStreetMap. By Maximilian Kohler.
+Version:     1.0.0
+Author:      Maximilian Kohler
+Author URI:  https://github.com/kohler-dev
+License:     GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: narrenverein
+Tags:        fasnet, narrenverein, carnival, dsgvo, german, classic-theme, dark
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+*/
+
+@import url('assets/css/main.css');

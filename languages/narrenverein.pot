@@ -1,0 +1,932 @@
+# Copyright (C) 2024 Maximilian Kohler
+# This file is distributed under the same license as the Narrenverein package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Narrenverein 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/kohler-dev/narrenverein/issues\n"
+"POT-Creation-Date: 2026-02-23 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Manual\n"
+"X-Domain: narrenverein\n"
+
+#: header.php
+msgid "Zum Hauptinhalt springen"
+msgstr ""
+
+#: header.php
+msgid "Hauptnavigation"
+msgstr ""
+
+#: header.php
+msgid "Menü öffnen"
+msgstr ""
+
+#: footer.php
+msgid "Navigation"
+msgstr ""
+
+#: footer.php
+msgid "Kontakt"
+msgstr ""
+
+#: footer.php
+msgid "E-Mail"
+msgstr ""
+
+#: footer.php
+msgid "Telefon"
+msgstr ""
+
+#: footer.php
+msgid "Schwäbisch-alemannische Fasnet"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Hauptnavigation"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Footer-Navigation"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Startseite"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Impressum"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Datenschutzerklärung"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termine"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termin"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termin hinzufügen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Neuen Termin hinzufügen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termin bearbeiten"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Alle Termine"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termine suchen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galerien"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galerie"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galerie hinzufügen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Neue Galerie hinzufügen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galerie bearbeiten"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Alle Galerien"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Veranstaltungstypen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Veranstaltungstyp"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Alle Typen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Neuen Typ hinzufügen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Termin-Details"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Datum *"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Uhrzeit (von)"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Uhrzeit (bis)"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Ort"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Ort – Karten-Link (optional)"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Abgesagt?"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Veranstaltung ist abgesagt"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galerie-Details"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Datum"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Zugehöriger Termin (ID)"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Optional: Beitrags-ID eines Termins eingeben."
+msgstr ""
+
+#: inc/post-types.php
+msgid "Bilder"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Bilder aus Mediathek wählen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Auswahl leeren"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Galeriebilder auswählen"
+msgstr ""
+
+#: inc/post-types.php
+msgid "Auswahl übernehmen"
+msgstr ""
+
+#: inc/options.php
+msgid "Narrenverein Einstellungen"
+msgstr ""
+
+#: inc/options.php
+msgid "A: Verein"
+msgstr ""
+
+#: inc/options.php
+msgid "Vereinsname *"
+msgstr ""
+
+#: inc/options.php
+msgid "Tagline / Motto"
+msgstr ""
+
+#: inc/options.php
+msgid "z. B. Schwäbisch-alemannische Weißnarren seit 1952"
+msgstr ""
+
+#: inc/options.php
+msgid "E-Mail"
+msgstr ""
+
+#: inc/options.php
+msgid "Telefon"
+msgstr ""
+
+#: inc/options.php
+msgid "Adresse (Footer)"
+msgstr ""
+
+#: inc/options.php
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/options.php
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/options.php
+msgid "YouTube URL"
+msgstr ""
+
+#: inc/options.php
+msgid "B: Hero (Startseite)"
+msgstr ""
+
+#: inc/options.php
+msgid "Hero-Bild"
+msgstr ""
+
+#: inc/options.php
+msgid "Bild wählen"
+msgstr ""
+
+#: inc/options.php
+msgid "Entfernen"
+msgstr ""
+
+#: inc/options.php
+msgid "Überschrift (H1)"
+msgstr ""
+
+#: inc/options.php
+msgid "Die Narren – Schwäbisch-alemannische Fasnet"
+msgstr ""
+
+#: inc/options.php
+msgid "Subline / Untertitel"
+msgstr ""
+
+#: inc/options.php
+msgid "Button 1"
+msgstr ""
+
+#: inc/options.php
+msgid "Button-Text"
+msgstr ""
+
+#: inc/options.php
+msgid "Button 2"
+msgstr ""
+
+#: inc/options.php
+msgid "Overlay-Deckkraft (0–1)"
+msgstr ""
+
+#: inc/options.php
+msgid "0 = transparent, 1 = komplett schwarz"
+msgstr ""
+
+#: inc/options.php
+msgid "C: Kurzvorstellung (Startseite Sektion 2)"
+msgstr ""
+
+#: inc/options.php
+msgid "Einleitungstext"
+msgstr ""
+
+#: inc/options.php
+msgid "Bild"
+msgstr ""
+
+#: inc/options.php
+msgid "CTA-Button"
+msgstr ""
+
+#: inc/options.php
+msgid "D: Häs-Highlight (Startseite Sektion 4)"
+msgstr ""
+
+#: inc/options.php
+msgid "Hintergrundbild"
+msgstr ""
+
+#: inc/options.php
+msgid "Titel"
+msgstr ""
+
+#: inc/options.php
+msgid "Text"
+msgstr ""
+
+#: inc/options.php
+msgid "E: Impressionen (Bildergrid, Startseite Sektion 5)"
+msgstr ""
+
+#: inc/options.php
+msgid "Bis zu 6 Bilder für das Impressionen-Grid auf der Startseite."
+msgstr ""
+
+#: inc/options.php
+msgid "Bilder wählen (bis zu 6)"
+msgstr ""
+
+#: inc/options.php
+msgid "F: Häs Bestandteile"
+msgstr ""
+
+#: inc/options.php
+msgid "Die einzelnen Teile des Häs (z. B. Maske, Gewand, Gürtel). Werden auf der Häs-Seite angezeigt."
+msgstr ""
+
+#: inc/options.php
+msgid "Bild"
+msgstr ""
+
+#: inc/options.php
+msgid "Entf."
+msgstr ""
+
+#: inc/options.php
+msgid "Name (z. B. Larve)"
+msgstr ""
+
+#: inc/options.php
+msgid "Kurzbeschreibung"
+msgstr ""
+
+#: inc/options.php
+msgid "Detailtext…"
+msgstr ""
+
+#: inc/options.php
+msgid "+ Bestandteil hinzufügen"
+msgstr ""
+
+#: inc/options.php
+msgid "G: Über uns"
+msgstr ""
+
+#: inc/options.php
+msgid "H: Mitmachen"
+msgstr ""
+
+#: inc/options.php
+msgid "Warum mitmachen?"
+msgstr ""
+
+#: inc/options.php
+msgid "Voraussetzungen"
+msgstr ""
+
+#: inc/options.php
+msgid "Ablauf / Schritte"
+msgstr ""
+
+#: inc/options.php
+msgid "Ansprechperson – Name"
+msgstr ""
+
+#: inc/options.php
+msgid "Ansprechperson – Funktion"
+msgstr ""
+
+#: inc/options.php
+msgid "z. B. Zunftmeister"
+msgstr ""
+
+#: inc/options.php
+msgid "Ansprechperson – E-Mail"
+msgstr ""
+
+#: inc/options.php
+msgid "Ansprechperson – Telefon"
+msgstr ""
+
+#: inc/options.php
+msgid "I: Häs – Detail-Seite"
+msgstr ""
+
+#: inc/options.php
+msgid "J: OpenStreetMap – Koordinaten"
+msgstr ""
+
+#: inc/options.php
+msgid "Breitengrad (Lat)"
+msgstr ""
+
+#: inc/options.php
+msgid "Längengrad (Lng)"
+msgstr ""
+
+#: inc/options.php
+msgid "K: Footer"
+msgstr ""
+
+#: inc/options.php
+msgid "Copyright-Text"
+msgstr ""
+
+#: inc/options.php
+msgid "Leer = Vereinsname wird verwendet."
+msgstr ""
+
+#: inc/options.php
+msgid "Footer-Tagline"
+msgstr ""
+
+#: inc/options.php
+msgid "L: Termine-Teaser"
+msgstr ""
+
+#: inc/options.php
+msgid "Anzahl Termine auf Startseite"
+msgstr ""
+
+#: inc/options.php
+msgid "3–5 nächste Termine"
+msgstr ""
+
+#: inc/options.php
+msgid "Einstellungen speichern"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Narrenverein"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Farben"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Primärfarbe (Rot)"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Primärfarbe dunkel"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Akzentfarbe (Gold)"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Hintergrundfarbe"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "Neue Kontaktanfrage von %s"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "Neue Kontaktanfrage über %s:"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "Name:"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "E-Mail:"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "Betreff:"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "Nachricht:"
+msgstr ""
+
+#: inc/contact-form.php
+msgid "DSGVO-Zustimmung erteilt."
+msgstr ""
+
+#: template-parts/home/hero.php
+msgid "Willkommen"
+msgstr ""
+
+#: template-parts/home/hero.php
+msgid "Entdecken"
+msgstr ""
+
+#: template-parts/home/kurzvorstellung.php
+msgid "Über uns"
+msgstr ""
+
+#: template-parts/home/kurzvorstellung.php
+msgid "Mehr erfahren"
+msgstr ""
+
+#: template-parts/home/termine-teaser.php
+msgid "Kalender"
+msgstr ""
+
+#: template-parts/home/termine-teaser.php
+msgid "Nächste Termine"
+msgstr ""
+
+#: template-parts/home/termine-teaser.php
+msgid "Alle Termine ansehen"
+msgstr ""
+
+#: template-parts/home/haes-highlight.php
+msgid "Das Häs"
+msgstr ""
+
+#: template-parts/home/haes-highlight.php
+msgid "Tracht & Brauchtum"
+msgstr ""
+
+#: template-parts/home/haes-highlight.php
+msgid "Zum Häs"
+msgstr ""
+
+#: template-parts/home/impressionen.php
+msgid "Galerie"
+msgstr ""
+
+#: template-parts/home/impressionen.php
+msgid "Impressionen"
+msgstr ""
+
+#: template-parts/home/impressionen.php
+msgid "Zur Galerie"
+msgstr ""
+
+#: template-parts/home/cta.php
+msgid "Teil der Gemeinschaft werden"
+msgstr ""
+
+#: template-parts/home/cta.php
+msgid "Werde Teil der %s"
+msgstr ""
+
+#: template-parts/home/cta.php
+msgid "Du liebst Fasnet und möchtest aktiv dabei sein? Wir freuen uns über jedes neue Mitglied, das unsere Gemeinschaft und unser Brauchtum mitgestaltet."
+msgstr ""
+
+#: template-parts/home/cta.php
+msgid "Jetzt mitmachen"
+msgstr ""
+
+#: template-parts/home/cta.php
+msgid "Kontakt aufnehmen"
+msgstr ""
+
+#: template-parts/events/event-card.php
+msgid "Uhr"
+msgstr ""
+
+#: template-parts/events/event-card.php
+msgid "Details"
+msgstr ""
+
+#: template-parts/events/event-card.php
+msgid "Abgesagt"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Jahr"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Alle Jahre"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Art"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Alle Arten"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Filtern"
+msgstr ""
+
+#: template-parts/events/event-filter.php
+msgid "Zurücksetzen"
+msgstr ""
+
+#: template-parts/gallery/gallery-card.php
+#: single-gallery.php
+msgid "%d Foto"
+msgid_plural "%d Fotos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/gallery/lightbox.php
+msgid "Bildansicht"
+msgstr ""
+
+#: template-parts/gallery/lightbox.php
+msgid "Schließen"
+msgstr ""
+
+#: template-parts/gallery/lightbox.php
+msgid "Vorheriges Bild"
+msgstr ""
+
+#: template-parts/gallery/lightbox.php
+msgid "Nächstes Bild"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Ihre Nachricht wurde erfolgreich gesendet. Wir melden uns so bald wie möglich."
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Beim Senden ist ein Fehler aufgetreten. Bitte prüfen Sie Ihre Angaben oder kontaktieren Sie uns direkt per E-Mail."
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Website (bitte leer lassen)"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Name"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Ihr Name"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "E-Mail"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "ihre@email.de"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Betreff"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Worum geht es?"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Nachricht"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Ihre Nachricht…"
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Ich habe die %1$sDatenschutzerklärung%2$s gelesen und stimme der Verarbeitung meiner Daten zu."
+msgstr ""
+
+#: template-parts/kontakt/contact-form.php
+msgid "Nachricht senden"
+msgstr ""
+
+#: template-parts/kontakt/osm-map.php
+msgid "Die interaktive Karte wird von OpenStreetMap bereitgestellt. Beim Laden werden keine personenbezogenen Daten an OpenStreetMap übertragen."
+msgstr ""
+
+#: template-parts/kontakt/osm-map.php
+msgid "Karte anzeigen"
+msgstr ""
+
+#: template-parts/kontakt/osm-map.php
+msgid "Standort auf OpenStreetMap"
+msgstr ""
+
+#: template-parts/kontakt/osm-map.php
+msgid "Kartendaten:"
+msgstr ""
+
+#: archive-events.php
+msgid "Kalender"
+msgstr ""
+
+#: archive-events.php
+msgid "Termine"
+msgstr ""
+
+#: archive-events.php
+msgid "Keine Termine gefunden."
+msgstr ""
+
+#: archive-gallery.php
+msgid "Fotos"
+msgstr ""
+
+#: archive-gallery.php
+msgid "Galerie"
+msgstr ""
+
+#: archive-gallery.php
+msgid "Noch keine Galerien vorhanden."
+msgstr ""
+
+#: single-events.php
+msgid "Datum"
+msgstr ""
+
+#: single-events.php
+msgid "Uhrzeit"
+msgstr ""
+
+#: single-events.php
+msgid "Uhr"
+msgstr ""
+
+#: single-events.php
+msgid "Ort"
+msgstr ""
+
+#: single-events.php
+msgid "Diese Veranstaltung wurde abgesagt."
+msgstr ""
+
+#: single-events.php
+msgid "Alle Termine"
+msgstr ""
+
+#: single-gallery.php
+msgid "Galerie"
+msgstr ""
+
+#: single-gallery.php
+msgid "Zugehöriger Termin:"
+msgstr ""
+
+#: single-gallery.php
+msgid "Foto %d öffnen"
+msgstr ""
+
+#: single-gallery.php
+msgid "Diese Galerie enthält noch keine Bilder."
+msgstr ""
+
+#: single-gallery.php
+msgid "Alle Galerien"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Wir über uns"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Tradition"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Brauchtum & Geschichte"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Brauchtum"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Gemeinschaft"
+msgstr ""
+
+#: page-templates/ueber-uns.php
+msgid "Zunftleben"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Tracht"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Das Häs"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Die einzelnen Teile"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Bestandteile des Häs"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Symbolik"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Bedeutung des Häs"
+msgstr ""
+
+#: page-templates/haes.php
+msgid "Bedeutung"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Motivation"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Warum mitmachen?"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Was brauche ich?"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Voraussetzungen"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "So geht es"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Wie wird man Mitglied?"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Kontakt"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Ansprechperson"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Name"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Funktion"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "E-Mail"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Telefon"
+msgstr ""
+
+#: page-templates/mitmachen.php
+msgid "Kontaktformular öffnen"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Schreib uns"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Kontakt"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "E-Mail"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Telefon"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Adresse"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Social"
+msgstr ""
+
+#: page-templates/kontakt.php
+msgid "Standort"
+msgstr ""
+
+#: 404.php
+msgid "Seite nicht gefunden"
+msgstr ""
+
+#: 404.php
+msgid "Die gewünschte Seite konnte leider nicht gefunden werden. Vielleicht hilft ein Blick auf unsere Startseite."
+msgstr ""
+
+#: 404.php
+msgid "Zur Startseite"
+msgstr ""
+
+#: index.php
+msgid "Kein Inhalt gefunden."
+msgstr ""
+
+#: template-parts/gallery/gallery-card.php
+msgid "Keine Vorschau"
+msgstr ""

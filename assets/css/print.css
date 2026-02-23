@@ -1,0 +1,58 @@
+/* ============================================================
+   Narrenverein — print.css
+   Basic print styles. Hides navigation, footer decorations.
+   ============================================================ */
+
+@media print {
+  .site-header,
+  .site-footer__social,
+  .site-nav__toggle,
+  .nv-hero__scroll,
+  .nv-hero__actions,
+  .nv-cta__actions,
+  .nv-lightbox,
+  .nv-osm-map,
+  .nv-event-filter,
+  .nv-pagination,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    color: #000;
+    background: #fff;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  a[href]::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+    color: #555;
+  }
+
+  a[href^="#"]::after,
+  a[href^="tel:"]::after,
+  a[href^="mailto:"]::after {
+    content: '';
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+    color: #000;
+  }
+
+  img {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+
+  .nv-bestandteile__item,
+  .nv-event-card {
+    page-break-inside: avoid;
+  }
+}
