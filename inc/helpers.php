@@ -38,6 +38,9 @@ function narrenverein_osm_embed_url(): string {
  * Sanitize a decimal coordinate value.
  */
 function narrenverein_sanitize_coordinate( string $value ): string {
+    if ( $value === '' ) {
+        return '';
+    }
     $float = (float) $value;
     return number_format( $float, 6, '.', '' );
 }

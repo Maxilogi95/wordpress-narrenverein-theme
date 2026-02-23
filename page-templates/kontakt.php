@@ -22,6 +22,8 @@ $instagram       = (string) get_option( 'narrenverein_instagram_url', '' );
 $facebook        = (string) get_option( 'narrenverein_facebook_url', '' );
 $youtube         = (string) get_option( 'narrenverein_youtube_url', '' );
 $ansprechpartner = (array) get_option( 'narrenverein_ansprechpartner', [] );
+$osm_lat         = (string) get_option( 'narrenverein_osm_lat', '' );
+$osm_lng         = (string) get_option( 'narrenverein_osm_lng', '' );
 ?>
 
 <main id="main-content" class="site-main">
@@ -120,6 +122,7 @@ $ansprechpartner = (array) get_option( 'narrenverein_ansprechpartner', [] );
     </section>
     <?php endif; ?>
 
+    <?php if ( $osm_lat && $osm_lng ) : ?>
     <!-- OSM Map -->
     <section class="nv-section">
         <div class="container">
@@ -127,6 +130,7 @@ $ansprechpartner = (array) get_option( 'narrenverein_ansprechpartner', [] );
             <?php get_template_part( 'template-parts/kontakt/osm-map' ); ?>
         </div>
     </section>
+    <?php endif; ?>
 
 </main>
 

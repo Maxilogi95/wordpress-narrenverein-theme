@@ -28,7 +28,7 @@
     // Auto-load if user previously accepted — hide overlay immediately (no flash)
     try {
         if ( localStorage.getItem( STORAGE_KEY ) === '1' ) {
-            consent.hidden = true;
+            consent.style.display = 'none';
             loadMap();
             return;
         }
@@ -40,7 +40,7 @@
     btn.addEventListener( 'click', function () {
         loadMap();
         iframe.addEventListener( 'load', function onLoad() {
-            consent.hidden = true;
+            consent.style.display = 'none';
             iframe.removeEventListener( 'load', onLoad );
         } );
     } );
