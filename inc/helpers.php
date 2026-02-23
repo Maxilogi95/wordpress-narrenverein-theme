@@ -94,6 +94,39 @@ function narrenverein_sanitize_impressionen_images( $raw ): array {
     return array_values( array_slice( $ids, 0, 6 ) );
 }
 
+/**
+ * Sanitize the Ansprechpartner JSON repeater.
+ *
+ * @param mixed $raw Raw POST value (JSON string).
+ * @return array<int, array{role:string,name:string,email:string,phone:string}>
+ */
+function narrenverein_sanitize_ansprechpartner( $raw ): array {
+    if ( ! is_string( $raw ) || empty( $raw ) ) {
+        return [];
+    }
+    $decoded = json_decode( $raw, true );
+    if ( ! is_array( $decoded ) ) {
+        return [];
+    }
+    $clean = [];
+    foreach ( array_values( $decoded ) as $item ) {
+        if ( ! is_array( $item ) ) {
+            continue;
+        }
+        $name = sanitize_text_field( $item['name'] ?? '' );
+        if ( ! $name ) {
+            continue;
+        }
+        $clean[] = [
+            'role'  => sanitize_text_field( $item['role'] ?? '' ),
+            'name'  => $name,
+            'email' => sanitize_email( $item['email'] ?? '' ),
+            'phone' => sanitize_text_field( $item['phone'] ?? '' ),
+        ];
+    }
+    return $clean;
+}
+
 // ── Color overrides ──────────────────────────────────────────────────────────
 
 /**

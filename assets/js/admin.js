@@ -161,7 +161,70 @@
 	// Serialize before form submit
 	$( 'form' ).on( 'submit', function () {
 		serializeBestandteile();
+		serializeAnsprechpartner();
 		serializeImpressionen();
+	} );
+
+	// ── Ansprechpartner repeater ───────────────────────────────────────────────
+
+	var $apList   = $( '#nv-ansprechpartner-list' );
+	var $apHidden = $( '#narrenverein_ansprechpartner_hidden' );
+
+	function serializeAnsprechpartner() {
+		var items = [];
+		$apList.find( '.nv-ap-item' ).each( function () {
+			var $item = $( this );
+			items.push( {
+				role:  $item.find( '[data-field="role"]' ).val(),
+				name:  $item.find( '[data-field="name"]' ).val(),
+				email: $item.find( '[data-field="email"]' ).val(),
+				phone: $item.find( '[data-field="phone"]' ).val(),
+			} );
+		} );
+		$apHidden.val( JSON.stringify( items ) );
+	}
+
+	function addAnsprechpartner( data ) {
+		var $item = cloneTemplate( 'ansprechpartner-tpl' );
+		if ( data ) {
+			$item.find( '[data-field="role"]' ).val( data.role || '' );
+			$item.find( '[data-field="name"]' ).val( data.name || '' );
+			$item.find( '[data-field="email"]' ).val( data.email || '' );
+			$item.find( '[data-field="phone"]' ).val( data.phone || '' );
+		}
+		$apList.append( $item );
+		return $item;
+	}
+
+	if ( typeof nvAdminData !== 'undefined' && nvAdminData.ansprechpartnerData ) {
+		$.each( nvAdminData.ansprechpartnerData, function ( i, data ) {
+			addAnsprechpartner( data );
+		} );
+	}
+
+	$( '#nv-ansprechpartner-add' ).on( 'click', function () {
+		addAnsprechpartner( null );
+	} );
+
+	$( document ).on( 'click', '.nv-ap-remove', function () {
+		$( this ).closest( '.nv-ap-item' ).remove();
+		serializeAnsprechpartner();
+	} );
+
+	$( document ).on( 'click', '.nv-ap-move-up', function () {
+		var $item = $( this ).closest( '.nv-ap-item' );
+		var $prev = $item.prev( '.nv-ap-item' );
+		if ( $prev.length ) { $item.insertBefore( $prev ); serializeAnsprechpartner(); }
+	} );
+
+	$( document ).on( 'click', '.nv-ap-move-down', function () {
+		var $item = $( this ).closest( '.nv-ap-item' );
+		var $next = $item.next( '.nv-ap-item' );
+		if ( $next.length ) { $item.insertAfter( $next ); serializeAnsprechpartner(); }
+	} );
+
+	$( document ).on( 'change input', '.nv-ap-item input', function () {
+		serializeAnsprechpartner();
 	} );
 
 	// ── Impressionen picker ───────────────────────────────────────────────────

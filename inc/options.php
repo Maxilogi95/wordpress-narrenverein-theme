@@ -88,6 +88,9 @@ function narrenverein_register_settings(): void {
 
         // L: Termine teaser
         'narrenverein_termine_teaser_count' => [ 'sanitize_callback' => 'narrenverein_sanitize_teaser_count' ],
+
+        // M: Ansprechpartner (JSON repeater)
+        'narrenverein_ansprechpartner' => [ 'sanitize_callback' => 'narrenverein_sanitize_ansprechpartner' ],
     ];
 
     foreach ( $options as $key => $args ) {
@@ -170,11 +173,14 @@ function narrenverein_admin_enqueue( string $hook ): void {
         ];
     }
 
+    $raw_ap = (array) get_option( 'narrenverein_ansprechpartner', [] );
+
     wp_add_inline_script(
         'nv-admin',
         'var nvAdminData = ' . wp_json_encode( [
-            'bestandteileData' => array_values( $raw_bestandteile ),
-            'impressionenData' => $impressionen_items,
+            'bestandteileData'    => array_values( $raw_bestandteile ),
+            'impressionenData'    => $impressionen_items,
+            'ansprechpartnerData' => array_values( $raw_ap ),
         ] ) . ';',
         'before'
     );
@@ -534,6 +540,38 @@ function narrenverein_render_settings_page(): void {
                     </td>
                 </tr>
             </table>
+
+            <hr style="margin:2em 0">
+
+            <!-- ── M: Ansprechpartner ─────────────────────── -->
+            <h2><?php esc_html_e( 'M: Ansprechpartner (Kontakt-Seite)', 'narrenverein' ); ?></h2>
+            <p class="description" style="margin-bottom:1em">
+                <?php esc_html_e( 'Ansprechpersonen mit Funktion — werden auf der Kontakt-Seite angezeigt.', 'narrenverein' ); ?>
+            </p>
+
+            <input type="hidden" id="narrenverein_ansprechpartner_hidden" name="narrenverein_ansprechpartner"
+                   value="<?php echo esc_attr( wp_json_encode( (array) get_option( 'narrenverein_ansprechpartner', [] ) ) ); ?>">
+
+            <template id="ansprechpartner-tpl">
+                <div class="nv-ap-item" style="border:1px solid #ddd;padding:12px;margin-bottom:8px;border-radius:4px;background:#fff">
+                    <div style="display:grid;grid-template-columns:140px 160px 1fr 130px auto;gap:8px;align-items:center">
+                        <input type="text"  data-field="role"  placeholder="<?php esc_attr_e( 'Funktion', 'narrenverein' ); ?>" style="width:100%">
+                        <input type="text"  data-field="name"  placeholder="<?php esc_attr_e( 'Name *', 'narrenverein' ); ?>" style="width:100%">
+                        <input type="email" data-field="email" placeholder="<?php esc_attr_e( 'E-Mail (optional)', 'narrenverein' ); ?>" style="width:100%">
+                        <input type="text"  data-field="phone" placeholder="<?php esc_attr_e( 'Telefon', 'narrenverein' ); ?>" style="width:100%">
+                        <div style="display:flex;flex-direction:column;gap:4px">
+                            <button type="button" class="button nv-ap-move-up"   title="Nach oben">↑</button>
+                            <button type="button" class="button nv-ap-move-down" title="Nach unten">↓</button>
+                            <button type="button" class="button nv-ap-remove"><?php esc_html_e( '✕', 'narrenverein' ); ?></button>
+                        </div>
+                    </div>
+                </div>
+            </template>
+
+            <div id="nv-ansprechpartner-list" style="margin-bottom:12px"></div>
+            <button type="button" class="button button-primary" id="nv-ansprechpartner-add">
+                <?php esc_html_e( '+ Ansprechperson hinzufügen', 'narrenverein' ); ?>
+            </button>
 
             <?php submit_button( __( 'Einstellungen speichern', 'narrenverein' ) ); ?>
         </form>

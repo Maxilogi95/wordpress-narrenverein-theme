@@ -15,12 +15,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 get_header();
 the_post();
 
-$email    = (string) get_option( 'narrenverein_email', '' );
-$phone    = (string) get_option( 'narrenverein_phone', '' );
-$address  = (string) get_option( 'narrenverein_address', '' );
-$instagram= (string) get_option( 'narrenverein_instagram_url', '' );
-$facebook = (string) get_option( 'narrenverein_facebook_url', '' );
-$youtube  = (string) get_option( 'narrenverein_youtube_url', '' );
+$email           = (string) get_option( 'narrenverein_email', '' );
+$phone           = (string) get_option( 'narrenverein_phone', '' );
+$address         = (string) get_option( 'narrenverein_address', '' );
+$instagram       = (string) get_option( 'narrenverein_instagram_url', '' );
+$facebook        = (string) get_option( 'narrenverein_facebook_url', '' );
+$youtube         = (string) get_option( 'narrenverein_youtube_url', '' );
+$ansprechpartner = (array) get_option( 'narrenverein_ansprechpartner', [] );
 ?>
 
 <main id="main-content" class="site-main">
@@ -85,6 +86,39 @@ $youtube  = (string) get_option( 'narrenverein_youtube_url', '' );
             </div>
         </div>
     </section>
+
+    <?php if ( ! empty( $ansprechpartner ) ) : ?>
+    <section class="nv-section nv-section--alt">
+        <div class="container">
+            <div class="nv-section__header">
+                <span class="nv-section__eyebrow"><?php esc_html_e( 'Team', 'narrenverein' ); ?></span>
+                <h2 class="nv-section__title"><?php esc_html_e( 'Ansprechpartner', 'narrenverein' ); ?></h2>
+                <span class="nv-divider"></span>
+            </div>
+            <div class="nv-ansprechpartner">
+                <?php foreach ( $ansprechpartner as $person ) : ?>
+                    <?php if ( empty( $person['name'] ) ) { continue; } ?>
+                    <div class="nv-ansprechpartner__card">
+                        <?php if ( ! empty( $person['role'] ) ) : ?>
+                            <span class="nv-ansprechpartner__role"><?php echo esc_html( $person['role'] ); ?></span>
+                        <?php endif; ?>
+                        <h3 class="nv-ansprechpartner__name"><?php echo esc_html( $person['name'] ); ?></h3>
+                        <?php if ( ! empty( $person['email'] ) ) : ?>
+                            <a href="mailto:<?php echo esc_attr( $person['email'] ); ?>" class="nv-ansprechpartner__link">
+                                <?php echo esc_html( $person['email'] ); ?>
+                            </a>
+                        <?php endif; ?>
+                        <?php if ( ! empty( $person['phone'] ) ) : ?>
+                            <a href="tel:<?php echo esc_attr( preg_replace( '/[^0-9+]/', '', $person['phone'] ) ); ?>" class="nv-ansprechpartner__link">
+                                <?php echo esc_html( $person['phone'] ); ?>
+                            </a>
+                        <?php endif; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
 
     <!-- OSM Map -->
     <section class="nv-section">
