@@ -133,21 +133,59 @@ function narrenverein_sanitize_ansprechpartner( $raw ): array {
 // ── Color overrides ──────────────────────────────────────────────────────────
 
 /**
+ * Convert a hex color string to an rgba() CSS value.
+ */
+function narrenverein_hex_to_rgba( string $hex, float $alpha ): string {
+    $hex = ltrim( $hex, '#' );
+    if ( strlen( $hex ) === 3 ) {
+        $hex = $hex[0] . $hex[0] . $hex[1] . $hex[1] . $hex[2] . $hex[2];
+    }
+    return sprintf(
+        'rgba(%d,%d,%d,%s)',
+        hexdec( substr( $hex, 0, 2 ) ),
+        hexdec( substr( $hex, 2, 2 ) ),
+        hexdec( substr( $hex, 4, 2 ) ),
+        $alpha
+    );
+}
+
+/**
  * Output inline <style> overriding CSS custom properties for admin-set colors.
  * Hooked to wp_head at priority 99.
  */
 function narrenverein_output_color_overrides(): void {
     $map = [
-        '--color-primary'      => get_option( 'narrenverein_color_primary', '' ),
-        '--color-primary-dark' => get_option( 'narrenverein_color_primary_dark', '' ),
-        '--color-accent'       => get_option( 'narrenverein_color_accent', '' ),
-        '--color-bg'           => get_option( 'narrenverein_color_bg', '' ),
+        '--color-bg'            => get_option( 'narrenverein_color_bg', '' ),
+        '--color-surface'       => get_option( 'narrenverein_color_surface', '' ),
+        '--color-surface-alt'   => get_option( 'narrenverein_color_surface_alt', '' ),
+        '--color-surface-light' => get_option( 'narrenverein_color_surface_light', '' ),
+        '--color-primary'       => get_option( 'narrenverein_color_primary', '' ),
+        '--color-primary-dark'  => get_option( 'narrenverein_color_primary_dark', '' ),
+        '--color-primary-light' => get_option( 'narrenverein_color_primary_light', '' ),
+        '--color-accent'        => get_option( 'narrenverein_color_accent', '' ),
+        '--color-accent-light'  => get_option( 'narrenverein_color_accent_light', '' ),
+        '--color-accent-dark'   => get_option( 'narrenverein_color_accent_dark', '' ),
+        '--color-text'          => get_option( 'narrenverein_color_text', '' ),
+        '--color-text-muted'    => get_option( 'narrenverein_color_text_muted', '' ),
+        '--color-text-inverse'  => get_option( 'narrenverein_color_text_inverse', '' ),
+        '--color-border'        => get_option( 'narrenverein_color_border', '' ),
+        '--color-border-light'  => get_option( 'narrenverein_color_border_light', '' ),
+        '--color-success'       => get_option( 'narrenverein_color_success', '' ),
+        '--color-error'         => get_option( 'narrenverein_color_error', '' ),
     ];
     $css = '';
     foreach ( $map as $var => $val ) {
         if ( $val && preg_match( '/^#[0-9a-fA-F]{3,6}$/', $val ) ) {
             $css .= $var . ':' . $val . ';';
         }
+    }
+    $success = get_option( 'narrenverein_color_success', '' );
+    if ( $success && preg_match( '/^#[0-9a-fA-F]{3,6}$/', $success ) ) {
+        $css .= '--color-success-bg:' . narrenverein_hex_to_rgba( $success, 0.15 ) . ';';
+    }
+    $error = get_option( 'narrenverein_color_error', '' );
+    if ( $error && preg_match( '/^#[0-9a-fA-F]{3,6}$/', $error ) ) {
+        $css .= '--color-error-bg:' . narrenverein_hex_to_rgba( $error, 0.15 ) . ';';
     }
     if ( $css ) {
         echo '<style id="nv-color-overrides">:root{' . esc_html( $css ) . '}</style>' . "\n";
