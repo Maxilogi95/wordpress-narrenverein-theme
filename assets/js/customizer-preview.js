@@ -56,4 +56,17 @@
     bindText( 'narrenverein_hero_subline','.nv-hero-subline' );
     bindText( 'narrenverein_footer_copyright', '.site-footer__copyright-text' );
 
+    // ── Hero overlay / vignette live preview ─────────────────────────────────
+    wp.customize( 'narrenverein_hero_overlay_opacity', function ( value ) {
+        value.bind( function ( v ) {
+            document.documentElement.style.setProperty( '--hero-overlay-opacity', parseFloat( v ) );
+        } );
+    } );
+
+    wp.customize( 'narrenverein_hero_vignette_opacity', function ( value ) {
+        value.bind( function ( v ) {
+            document.documentElement.style.setProperty( '--hero-vignette-opacity', parseFloat( v ) );
+        } );
+    } );
+
 }() );

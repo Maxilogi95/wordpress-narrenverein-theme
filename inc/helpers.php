@@ -187,6 +187,11 @@ function narrenverein_output_color_overrides(): void {
     if ( $error && preg_match( '/^#[0-9a-fA-F]{3,6}$/', $error ) ) {
         $css .= '--color-error-bg:' . narrenverein_hex_to_rgba( $error, 0.15 ) . ';';
     }
+    $overlay_op  = narrenverein_sanitize_opacity( get_option( 'narrenverein_hero_overlay_opacity', '0.62' ) );
+    $vignette_op = narrenverein_sanitize_opacity( get_option( 'narrenverein_hero_vignette_opacity', '0.35' ) );
+    $css .= '--hero-overlay-opacity:' . $overlay_op . ';';
+    $css .= '--hero-vignette-opacity:' . $vignette_op . ';';
+
     if ( $css ) {
         echo '<style id="nv-color-overrides">:root{' . esc_html( $css ) . '}</style>' . "\n";
     }

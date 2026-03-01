@@ -303,15 +303,7 @@ function narrenverein_render_settings_page(): void {
                                placeholder="https://..." class="regular-text">
                     </td>
                 </tr>
-                <tr>
-                    <th scope="row"><label for="narrenverein_hero_overlay_opacity"><?php esc_html_e( 'Overlay-Deckkraft (0–1)', 'narrenverein' ); ?></label></th>
-                    <td>
-                        <input type="number" id="narrenverein_hero_overlay_opacity" name="narrenverein_hero_overlay_opacity"
-                               value="<?php echo esc_attr( get_option( 'narrenverein_hero_overlay_opacity', '0.62' ) ); ?>"
-                               min="0" max="1" step="0.05" style="width:80px">
-                        <p class="description"><?php esc_html_e( '0 = transparent, 1 = komplett schwarz', 'narrenverein' ); ?></p>
-                    </td>
-                </tr>
+
             </table>
 
             <hr style="margin:2em 0">

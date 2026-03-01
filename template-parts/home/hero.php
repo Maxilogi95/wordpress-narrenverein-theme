@@ -16,8 +16,6 @@ $btn1_txt = (string) get_option( 'narrenverein_hero_btn1_text', 'Mitmachen' );
 $btn1_url = (string) get_option( 'narrenverein_hero_btn1_url', '' );
 $btn2_txt = (string) get_option( 'narrenverein_hero_btn2_text', 'Termine' );
 $btn2_url = (string) get_option( 'narrenverein_hero_btn2_url', '' );
-$opacity  = (float) get_option( 'narrenverein_hero_overlay_opacity', '0.62' );
-
 if ( ! $btn1_url ) {
     $pg = get_page_by_path( 'mitmachen' );
     if ( $pg ) {
@@ -42,10 +40,6 @@ if ( ! $h1 ) {
     $h1 = $group_name;
 }
 
-// Overlay rgba
-$opacity  = max( 0, min( 1, $opacity ) );
-$r        = 10; $g = 7; $b = 4;
-$overlay_color = "rgba({$r},{$g},{$b},{$opacity})";
 ?>
 
 <section class="nv-hero" aria-label="<?php esc_attr_e( 'Willkommen', 'narrenverein' ); ?>">
@@ -62,7 +56,7 @@ $overlay_color = "rgba({$r},{$g},{$b},{$opacity})";
         <div class="nv-hero__bg" style="background: linear-gradient(135deg, #0F0C09 0%, #251E16 50%, #0F0C09 100%)"></div>
     <?php endif; ?>
 
-    <div class="nv-hero__overlay" style="background:<?php echo esc_attr( $overlay_color ); ?>"></div>
+    <div class="nv-hero__overlay"></div>
 
     <div class="nv-hero__content">
         <span class="nv-hero__eyebrow"><?php echo esc_html( $group_name ); ?></span>

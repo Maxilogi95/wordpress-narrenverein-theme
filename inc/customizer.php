@@ -40,6 +40,41 @@ function narrenverein_customize_register( WP_Customize_Manager $wp_customize ): 
         }
     };
 
+    // ── 0. Startseite / Hero ───────────────────────────────────────────────
+    $wp_customize->add_section( 'nv_hero', [
+        'title'    => __( 'Startseite / Hero', 'narrenverein' ),
+        'panel'    => 'nv_panel',
+        'priority' => 5,
+    ] );
+
+    $wp_customize->add_setting( 'narrenverein_hero_overlay_opacity', [
+        'type'              => 'option',
+        'default'           => '0.62',
+        'sanitize_callback' => 'narrenverein_sanitize_opacity',
+        'transport'         => 'postMessage',
+    ] );
+    $wp_customize->add_control( 'narrenverein_hero_overlay_opacity', [
+        'label'       => __( 'Overlay-Deckkraft', 'narrenverein' ),
+        'description' => __( '0 = transparent, 1 = komplett schwarz', 'narrenverein' ),
+        'section'     => 'nv_hero',
+        'type'        => 'range',
+        'input_attrs' => [ 'min' => '0', 'max' => '1', 'step' => '0.01' ],
+    ] );
+
+    $wp_customize->add_setting( 'narrenverein_hero_vignette_opacity', [
+        'type'              => 'option',
+        'default'           => '0.35',
+        'sanitize_callback' => 'narrenverein_sanitize_opacity',
+        'transport'         => 'postMessage',
+    ] );
+    $wp_customize->add_control( 'narrenverein_hero_vignette_opacity', [
+        'label'       => __( 'Vignette-Intensität', 'narrenverein' ),
+        'description' => __( 'Zentrale Abdunkelung zur besseren Textlesbarkeit', 'narrenverein' ),
+        'section'     => 'nv_hero',
+        'type'        => 'range',
+        'input_attrs' => [ 'min' => '0', 'max' => '1', 'step' => '0.05' ],
+    ] );
+
     // ── 1a. Hintergründe ───────────────────────────────────────────────────
     $wp_customize->add_section( 'nv_colors_bg', [
         'title'    => __( 'Hintergründe', 'narrenverein' ),
